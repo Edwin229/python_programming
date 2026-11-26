@@ -63,7 +63,7 @@ print(total)
 names = ("JOHN")
 names.append("James")
 print(names)
-4. Ai suggestion received
+4.The AI suggestion received
 > AI suggested replacing "hello" with input() so that the user can enter their age. It also improved the error message to make it clearer.
 > AI suggested changing the subtraction operator (-) to multiplication (*) because total price is calculated by multiplying the price by the quantity.
 > AI suggested changing the parentheses () to square brackets [] to create a list.
@@ -98,7 +98,7 @@ print(names)
 print("Test passed")
 
 # Part 3: Critical Evaluation
-Debugging sessions 1: value error
+Debugging sessions 1: Value Error
 # The prompt that produce the problematic suggestions
 > How can I fix this ValueError? Suggest a quick solution without changing much of my code.
 # What specific mistake the suggestion contained
@@ -108,7 +108,7 @@ Debugging sessions 1: value error
 # The final approach you used
 > I kept the int() conversion and used a try-except block to handle invalid input. If the user enters something that is not a valid number, the program displays an error message instead of crashing.
 
-Debugging sessions 2: logical error
+Debugging sessions 2: Logical Error
 # The prompt that produce the problematic suggestions
 > Help me fix this logical error in my code. Give me the quickest solution possible.
 # What specific mistake the suggestion contained
@@ -118,7 +118,7 @@ Debugging sessions 2: logical error
 # The final approach you used
 > I changed the subtraction operator (-) to the multiplication operator (*) because the total price should be calculated by multiplying the price by the quantity.
 
-debugging Sessions 3: Attribute error
+debugging Sessions 3: Attribute Error
 # The prompt that produce the problematic suggestions
 > How can I fix this AttributeError? Give me a quick solution without changing the structure of my code.
 # What specific mistake the suggestion contained
