@@ -41,11 +41,11 @@ names = ["JOHN"]
 names.append("James")
 print(names)
 2. The Five Debugging prompt
-> context: I am learning python as a beginner, I deliberatly introduce this bugs: value error, logical error and attribute error, please help me to identify each bugs, Explain what is causing it.
+> context: I am learning python as a beginner, I deliberately introduce these bugs: value error, logical error and attribute error, please help me to identify each bug, explain what is causing it.
 > Explain why this error are happening in my code 
-> Show me simple example on how produce this errors 
-> Help me to fix this code wihhout change my project 
-> show me how to fixed this code 
+> Show me simple example on how produce these errors 
+> Help me to fix this code washout change my project 
+> show me how to fix this code
 3. The minimum veriable Reproduction you created
 # value error 
 try:
