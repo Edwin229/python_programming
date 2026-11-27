@@ -11,4 +11,3 @@ for i in range(1, 51):
 
 for i in range(ord("A"), ord("Z") +1):
     print(chr(i), end=" ")
-    
