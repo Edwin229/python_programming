@@ -79,7 +79,7 @@ try:
  print("Exponentiation:", round(exponentiation, 2))
 
 except OverflowError:
- print("Exponencial: result is too large!")
+ print("Exponentiation: result is too large!")
 
 # Display the summery
 print()
