@@ -16,87 +16,97 @@ operations =[
     "Quit"
 ]
 
-# Accept the user choice
+# Display the menu and accept the user's choice
 while True:
-    print("----MENU OF OPERATION----")
+    print("---- MENU OF OPERATIONS ----")
+
     for i, operation in enumerate(operations, start=1):
         print(f"{i}. {operation}")
 
-# Using break to exit the loop When the user chooses quit and continue to skip back the menu when the user ente invalid menu choice
-while True:
-   menu_choice = input("Enter your choice (1-8): ").strip()
-while True:
- if menu_choice not in["1", "2", "3", "4", "5", "6", "7", "8"]:
-   print (" invalid choice, please select 1-8.")
-   continue
- if menu_choice == "8":
-   print("Exiting the calculator. Goodbye!")
-   break
- # validate the user input for two numbers.
-while True:
- first_number = input("Enter the first number: ")
- if first_number.strip() == "":
-    print("Error: The input cannot be empty.")
-    continue
- 
- try:
-    first_number = float(first_number)
-    break
- except ValueError:
-    print("Error: Please enter a valid number.")
-    continue
+    # Accept the user choice
+    menu_choice = input("Enter your choice (1-8): ").strip()
 
-while True:
- second_number = input("Enter the second number: ")
- if second_number.strip() == "":
-    print("Error: The input cannot be empty.")
-    continue
- 
- try:
-    second_number = float(second_number)
-    break
- except ValueError:
-    print("Error: Please enter a valid number.")
-    continue
+    # Validate the menu choice
+    if menu_choice not in ["1", "2", "3", "4", "5", "6", "7", "8"]:
+        print("Invalid choice. Please select 1-8.")
+        continue
 
-# using if,elif, else to route the correct operation based on the menu_choice
-print()
-if menu_choice == "1":
-   result = first_number + second_number
-   print("Result:", result)
+    # Exit the calculator
+    if menu_choice == "8":
+        print("Exiting the calculator. Goodbye!")
+        break
 
-elif menu_choice == "2":
-    result = first_number - second_number
-    print("Result:", result)
+    # Validate the first number
+    while True:
+        first_number = input("Enter the first number: ")
 
-elif menu_choice == "3":
-   result = first_number * second_number
-   print("Result:", result)
+        if first_number.strip() == "":
+            print("Error: The input cannot be empty.")
+            continue
 
-elif menu_choice == "4":
-   if second_number == 0:
-      print("Error: Division by zero is not allowed.")
-   else:
-    result = first_number / second_number
-   print("Result:", result)
+        try:
+            first_number = float(first_number)
+            break
 
-elif menu_choice == "5":
-   if second_number == 0:
-      print("Error: Division by zero is not allowed.")
-   else:
-    result = first_number // second_number
-    print("Result:", result)
+        except ValueError:
+            print("Error: Please enter a valid number.")
 
-elif menu_choice == "6":
-   if second_number == 0:
-      print("Error: Division by zero is not allowed.")
-   else:
-    result = first_number % second_number
-    print("Result:", result)
+    # Validate the second number
+    while True:
+        second_number = input("Enter the second number: ")
 
-elif menu_choice == "7":
-   result = first_number ** second_number
-   print("Result:", result)
+        if second_number.strip() == "":
+            print("Error: The input cannot be empty.")
+            continue
 
-# continue to the opeation after displaying the result
-input("press enter to return to menu...")
+        try:
+            second_number = float(second_number)
+            break
+
+        except ValueError:
+            print("Error: Please enter a valid number.")
+
+    # Perform the selected arithmetic operation
+    print()
+
+    if menu_choice == "1":
+        result = first_number + second_number
+        print("Result:", result)
+
+    elif menu_choice == "2":
+        result = first_number - second_number
+        print("Result:", result)
+
+    elif menu_choice == "3":
+        result = first_number * second_number
+        print("Result:", result)
+
+    elif menu_choice == "4":
+        if second_number == 0:
+            print("Error: Division by zero is not allowed.")
+        else:
+            result = first_number / second_number
+            print("Result:", result)
+
+    elif menu_choice == "5":
+        if second_number == 0:
+            print("Error: Division by zero is not allowed.")
+        else:
+            result = first_number // second_number
+            print("Result:", result)
+
+    elif menu_choice == "6":
+        if second_number == 0:
+            print("Error: Division by zero is not allowed.")
+        else:
+            result = first_number % second_number
+            print("Result:", result)
+
+    elif menu_choice == "7":
+        result = first_number ** second_number
+        print("Result:", result)
+
+    # Return to the menu
+    input("Press Enter to return to the menu...")
+
+
